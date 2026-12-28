@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swarm — Kevin Dai</title>
+  <meta name="description" content="Kevin Dai studies chemical engineering and AI at the University of Toronto. Explore his battery research, publications, engineering projects and videos as @kevinroams.exe.">
+  <meta name="theme-color" content="#f9f6ee">
+  <link rel="icon" href="assets/kd.svg">
+  <link rel="preload" href="assets/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap top">
+    <a class="brand" href="index.html" aria-label="Kevin Dai home">Kevin’s field notes</a>
+    <nav aria-label="Main">
+        <a href="research.html">Research</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Résumé</a>
+    </nav>
+  </div></header>
+  <main class="wrap detail" id="main">
+    <a class="back" href="projects.html">← All projects</a>
+  <div class="category"><img src="assets/marks/nvidia.svg" alt="">NVIDIA Spark Hacks / Toronto</div>
+  <h1>Swarm · Rerouting waste collection in Toronto</h1><p class="lead">We deployed a multi-agent system locally to help dispatchers reroute garbage trucks when roads close, pickups fall behind, or 311 reports spike.</p>
+  <div class="byline"><span class="topic">Urban Operations</span><span>Team RouteWise · Toronto open data</span></div>
+  <div class="facts"><div><b>Local inference</b>with NVIDIA NIM</div><div><b>OR-Tools</b>for vehicle routing</div></div>
+  <div class="gallery" role="region" aria-label="Project media"><figure ><a class="full-image" href="assets/spark-team.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Team RouteWise at NVIDIA Spark Hacks Toronto"><img src="assets/spark-team.jpg" alt="Team RouteWise at NVIDIA Spark Hacks Toronto" ></a><figcaption>Team RouteWise at NVIDIA Spark Hacks Toronto</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/toronto-block.svg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Pickup demand around the John Street depot in our Toronto simulation"><img src="assets/toronto-block.svg" alt="Pickup demand around the John Street depot in our Toronto simulation" loading="lazy"></a><figcaption>Pickup demand around the John Street depot in our Toronto simulation · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></figcaption></figure>
+<figure hidden><a class="full-image" href="assets/spark-build.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Building Swarm at NVIDIA Spark Hacks"><img src="assets/spark-build.jpg" alt="Building Swarm at NVIDIA Spark Hacks" loading="lazy"></a><figcaption>Building Swarm at NVIDIA Spark Hacks</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/spark-table.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Our workspace, complete with snacks"><img src="assets/spark-table.jpg" alt="Our workspace, complete with snacks" loading="lazy"></a><figcaption>Our workspace, complete with snacks</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/spark-break.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — A quick break on the hackathon couch"><img src="assets/spark-break.jpg" alt="A quick break on the hackathon couch" loading="lazy"></a><figcaption>A quick break on the hackathon couch</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/marks/swarm.png" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Our bee logo for Swarm"><img src="assets/marks/swarm.png" alt="Our bee logo for Swarm" loading="lazy"></a><figcaption>Our bee logo for Swarm</figcaption></figure>
+    <div class="switch"><button aria-label="Previous slide">←</button><span aria-live="polite">1 / 6</span><button aria-label="Next slide">→</button></div>
+    <div class="thumbnails"><button type="button" aria-label="Show Team RouteWise at NVIDIA Spark Hacks Toronto" aria-current="true"><img src="assets/spark-team.jpg" alt="" loading="lazy"></button><button type="button" aria-label="Show Pickup demand around the John Street depot in our Toronto simulation" aria-current="false"><img src="assets/toronto-block.svg" alt="" loading="lazy"></button><button type="button" aria-label="Show Building Swarm at NVIDIA Spark Hacks" aria-current="false"><img src="assets/spark-build.jpg" alt="" loading="lazy"></button><button type="button" aria-label="Show Our workspace, complete with snacks" aria-current="false"><img src="assets/spark-table.jpg" alt="" loading="lazy"></button><button type="button" aria-label="Show A quick break on the hackathon couch" aria-current="false"><img src="assets/spark-break.jpg" alt="" loading="lazy"></button><button type="button" aria-label="Show Our bee logo for Swarm" aria-current="false"><img src="assets/marks/swarm.png" alt="" loading="lazy"></button></div>
+  </div>
+  <div class="story"><h2 class="label">Project notes</h2>
+    <p>A holiday delays collection by a day. Then a street closes and missed pickup reports start coming in. Which stops should move to another truck, and what should the driver do next?</p><p>For the Urban Operations track at NVIDIA Spark Hacks Toronto, our team, RouteWise, built Swarm to test those decisions with City of Toronto open data and simulated disruptions.</p><p>A locally deployed AI coordinator interprets each event and calls tools that turn it into routing constraints. OR-Tools calculates the routes. The system then explains the changes to dispatchers and prepares updated instructions for drivers.</p>
+
+    <div class="tags"><span>Python</span><span>NVIDIA NIM</span><span>OR-Tools</span></div>
+    <div class="actions"><a class="button primary" href="https://github.com/zhechengyin/Nvidia_Spark_Hack">GitHub ↗</a><a class="button " href="https://open.toronto.ca/">Toronto open data ↗</a></div>
+  </div>
+
+  <div class="next"><a href="projects.html">← All projects</a><a href="socialeyes.html">SocialEYES →</a></div>
+  </main>
+  <footer><div class="wrap bottom">
+    <span>© 2026 Kevin Dai</span>
+    <div><a href="contact.html">Contact</a><a href="https://www.linkedin.com/in/kevin-dai-b72952281/">LinkedIn</a><a href="https://github.com/yukevindai">GitHub</a><a href="https://devpost.com/codedai517">Devpost</a><a href="https://www.instagram.com/kevinroams.exe/">Instagram</a></div>
+  </div></footer>
+</body>
+</html>

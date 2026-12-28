@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>Illustrated section of a porous carbon electrode</title>
+<defs>
+ <pattern id="bg" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#704229" opacity=".32"/></pattern>
+ <pattern id="dots" width="36" height="31.18" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="9" cy="8" r="7" stroke="#f6ce84" stroke-width="1.5" fill="#2b3530"/><circle cx="27" cy="23.6" r="7" stroke="#f6ce84" stroke-width="1.5" fill="#2b3530"/></pattern>
+ <pattern id="lines" width="6" height="36" patternUnits="userSpaceOnUse"><path d="M3 0v36" stroke="#e6aa78" stroke-width="1"/></pattern>
+ <g id="slab"><path d="M0 68 143 0 294 56 151 126z" fill="#9e4e2d"/><path d="M0 68 143 0 294 56 151 126z" fill="url(#dots)"/>
+ <path d="M0 68 151 126 294 56v32L151 159 0 100z" fill="#51392c"/>
+ <path d="M0 68 151 126v33L0 100z" fill="url(#lines)"/>
+ <path d="M0 68 151 126 294 56M151 126v33" stroke="#fbe9b7" fill="none" stroke-width="2"/></g>
+</defs>
+<path d="M0 0h640v360H0z" fill="#e7cda1"/><path d="M0 0h640v360H0z" fill="url(#bg)"/>
+<use href="#slab" x="167" y="148"/><use href="#slab" x="167" y="97"/><use href="#slab" x="167" y="46"/>
+<g fill="none" stroke="#573b24" stroke-width="1.5"><path d="M259 103H140l-40 40M434 183h94l28-35M221 246H114l-26-30"/><circle cx="259" cy="103" r="13" stroke="#f4e8c4"/><circle cx="434" cy="183" r="6" stroke="#f4e8c4"/><circle cx="221" cy="246" r="6" stroke="#f4e8c4"/></g>
+<g font-family="monospace" font-size="16" letter-spacing="2" fill="#573b24"><text x="55" y="164">PORES</text><text x="455" y="136">CARBON</text><text x="31" y="207">CHANNELS</text></g>
+</svg>

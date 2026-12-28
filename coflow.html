@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoFlow — Kevin Dai</title>
+  <meta name="description" content="Kevin Dai studies chemical engineering and AI at the University of Toronto. Explore his battery research, publications, engineering projects and videos as @kevinroams.exe.">
+  <meta name="theme-color" content="#f9f6ee">
+  <link rel="icon" href="assets/kd.svg">
+  <link rel="preload" href="assets/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap top">
+    <a class="brand" href="index.html" aria-label="Kevin Dai home">Kevin’s field notes</a>
+    <nav aria-label="Main">
+        <a href="research.html">Research</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Résumé</a>
+    </nav>
+  </div></header>
+  <main class="wrap detail" id="main">
+    <a class="back" href="projects.html">← All projects</a>
+  <div class="category"><img src="assets/marks/coflow.svg" alt="">HackRice 16 / Houston</div>
+  <h1>CoFlow · Multiplayer AI for teams</h1><p class="lead">Teammates edit a document together, give AI agents a task, and review each proposed change before it goes into the shared file.</p>
+  <div class="byline"><span class="topic">Multiplayer AI</span><span>React · Fastify · Supabase · Monaco Editor</span></div>
+  <div class="facts"><div><b>Live editing</b>with shared cursors</div><div><b>Git diffs</b>for reviewing agent changes</div></div>
+  <figure class="demo">
+    <iframe title="CoFlow demo" src="https://www.youtube-nocookie.com/embed/kfppvnwa91I"
+      referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    <figcaption>CoFlow demo <a class="text-link" href="https://youtu.be/kfppvnwa91I">Watch on YouTube ↗</a></figcaption>
+  </figure>
+  <div class="story"><h2 class="label">Project notes</h2>
+    <p>At HackRice 16 in Houston, we kept running into the problem we’d come to solve. Each of us was working with AI in a separate conversation, so it was easy to lose track of what someone else had already changed.</p><p>We built CoFlow around a shared task. Everyone can discuss the goal, edit the draft, and see what the agents are working on. A Gemini coordinator splits the task into assignments that can run in parallel.</p><p>We kept the agents’ changes on separate Git branches. That lets the team compare a proposed edit with the current draft, resolve conflicts, and decide what to merge.</p>
+
+    <div class="tags"><span>Gemini</span><span>Yjs</span><span>TypeScript</span><span>Git</span></div>
+    <div class="actions"><a class="button primary" href="https://try-coflow.us/">Try CoFlow ↗</a><a class="button " href="https://devpost.com/software/coflow-ckxe2h">Devpost ↗</a><a class="button " href="https://github.com/WoodyPython/hackrice-multiplayer-agents">GitHub ↗</a></div>
+  </div>
+  <div class="gallery" role="region" aria-label="Project media"><figure ><a class="full-image" href="assets/coflow-live.png" target="_blank" rel="noopener" aria-label="Open full size in a new tab — The live CoFlow homepage and sample workspace"><img src="assets/coflow-live.png" alt="The live CoFlow homepage and sample workspace" ></a><figcaption>The live CoFlow homepage and sample workspace</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/hackrice-team.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Our CoFlow team at HackRice 16 in Houston"><img src="assets/hackrice-team.jpg" alt="Our CoFlow team at HackRice 16 in Houston" loading="lazy"></a><figcaption>Our CoFlow team at HackRice 16 in Houston</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/hackrice-terminal.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — A look at the terminal during HackRice"><img src="assets/hackrice-terminal.jpg" alt="A look at the terminal during HackRice" loading="lazy"></a><figcaption>A look at the terminal during HackRice</figcaption></figure>
+<figure hidden><a class="full-image" href="assets/coflow.jpg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Reviewing a proposed edit in the HackRice demo"><img src="assets/coflow.jpg" alt="Reviewing a proposed edit in the HackRice demo" loading="lazy"></a><figcaption>Reviewing a proposed edit in the HackRice demo</figcaption></figure>
+    <div class="switch"><button aria-label="Previous slide">←</button><span aria-live="polite">1 / 4</span><button aria-label="Next slide">→</button></div>
+    <div class="thumbnails"><button type="button" aria-label="Show The live CoFlow homepage and sample workspace" aria-current="true"><img src="assets/coflow-live.png" alt="" loading="lazy"></button><button type="button" aria-label="Show Our CoFlow team at HackRice 16 in Houston" aria-current="false"><img src="assets/hackrice-team.jpg" alt="" loading="lazy"></button><button type="button" aria-label="Show A look at the terminal during HackRice" aria-current="false"><img src="assets/hackrice-terminal.jpg" alt="" loading="lazy"></button><button type="button" aria-label="Show Reviewing a proposed edit in the HackRice demo" aria-current="false"><img src="assets/coflow.jpg" alt="" loading="lazy"></button></div>
+  </div>
+  <div class="next"><a href="projects.html">← All projects</a><a href="swarm.html">Swarm →</a></div>
+  </main>
+  <footer><div class="wrap bottom">
+    <span>© 2026 Kevin Dai</span>
+    <div><a href="contact.html">Contact</a><a href="https://www.linkedin.com/in/kevin-dai-b72952281/">LinkedIn</a><a href="https://github.com/yukevindai">GitHub</a><a href="https://devpost.com/codedai517">Devpost</a><a href="https://www.instagram.com/kevinroams.exe/">Instagram</a></div>
+  </div></footer>
+</body>
+</html>

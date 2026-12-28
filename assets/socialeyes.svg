@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <title>SocialEYES smart glasses with two matching heart signals</title>
+  <defs>
+    <radialGradient id="sky" cx=".54" cy=".48" r=".73">
+      <stop stop-color="#814453"/><stop offset=".58" stop-color="#412339"/><stop offset="1" stop-color="#241b2c"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".62" y2="1">
+      <stop stop-color="#8f6279"/><stop offset=".38" stop-color="#432d45"/>
+      <stop offset=".73" stop-color="#2d2237"/><stop offset="1" stop-color="#66394a"/>
+    </linearGradient>
+    <linearGradient id="frame" x2=".2" y2="1">
+      <stop stop-color="#ffe0bd"/><stop offset="1" stop-color="#e17e6b"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#fcd5af" opacity=".19"/>
+    </pattern>
+    <path id="pixel" d="M-44-22h10v-10h22v10H0v10h1v-10h11v-10h22v10h10V1H34v11H23v11H12v10H1v9h-2v-9h-11V23h-11V12h-11V1h-10Z"/>
+    <g id="lens">
+      <path d="M-119-59Q-110-77-26-75C82-73 118-58 115-28Q104 68 52 78Q-24 92-76 69Q-116 52-119-59Z" fill="url(#glass)" stroke="url(#frame)" stroke-width="13"/>
+      <path d="M-92-45Q-71-52-32-51M-92-29l20-3" stroke="#fff4d7" stroke-width="5" opacity=".58" stroke-linecap="round"/>
+      <use href="#pixel" fill="#ff806f" stroke="#ffac8c" stroke-width="2"/>
+    </g>
+    <path id="spark" d="M0-21Q2-2 16 0Q2 2 0 21Q-2 2-16 0Q-2-2 0-21" fill="#ffe0bd"/>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <rect width="800" height="450" fill="url(#dots)"/>
+  <g stroke="#ffa58c" opacity=".32" transform="rotate(-8 400 225)">
+    <ellipse cx="400" cy="225" rx="363" ry="131"/>
+    <ellipse cx="400" cy="225" rx="394" ry="153" stroke-dasharray="4 10"/>
+    <circle cx="250" cy="225" r="197"/><circle cx="550" cy="225" r="197"/>
+  </g>
+  <g transform="rotate(-6 400 225)">
+    <path d="M127 176L260 91q30-20 63 21m350 64L540 91q-30-20-63 21" stroke="#d88b7c" stroke-width="12" stroke-linecap="round"/>
+    <path d="M355 196q45-29 90 0M114 166l25 7m547-7-25 7" stroke="#ffd4ad" stroke-width="25" stroke-linecap="round"/>
+    <use href="#lens" transform="translate(249 224)"/>
+    <use href="#lens" transform="translate(551 224) scale(-1 1)"/>
+    <circle cx="126" cy="170" r="8" fill="#412a3b"/><circle cx="674" cy="170" r="5" fill="#412a3b"/>
+    <path d="M398 139v-23m-24 31-15-19m64 19 15-19" stroke="#ffc297" stroke-linecap="round" stroke-width="5"/>
+  </g>
+  <use href="#spark" x="124" y="117"/><use href="#spark" x="688" y="307"/>
+  <use href="#spark" transform="translate(636 76) scale(.7)"/>
+  <use href="#spark" transform="translate(239 373) scale(.58)"/>
+  <circle cx="563" cy="343" r="5" fill="#ef907c"/><circle cx="60" cy="274" r="5" fill="#ef907c"/>
+</svg>

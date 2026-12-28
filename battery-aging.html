@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battery aging — Kevin Dai</title>
+  <meta name="description" content="Kevin Dai studies chemical engineering and AI at the University of Toronto. Explore his battery research, publications, engineering projects and videos as @kevinroams.exe.">
+  <meta name="theme-color" content="#f9f6ee">
+  <link rel="icon" href="assets/kd.svg">
+  <link rel="preload" href="assets/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap top">
+    <a class="brand" href="index.html" aria-label="Kevin Dai home">Kevin’s field notes</a>
+    <nav aria-label="Main">
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Résumé</a>
+    </nav>
+  </div></header>
+  <main class="wrap detail" id="main">
+    <a class="back" href="projects.html">← All projects</a>
+  <div class="category"><img src="assets/marks/atoms.png" alt="">ATOMS Lab / Summer 2025</div>
+  <h1>Predicting how lithium-ion batteries age</h1><p class="lead">I compared models that predict how changes in the electrolyte affect capacity loss and resistance.</p>
+  <div class="byline"><span class="topic">Battery Modeling</span><span>ATOMS Laboratory · University of Toronto</span></div>
+  <div class="facts"><div><b>3 model families</b>compared on held-out data</div><div><b>SHAP</b>for interpreting predictions</div></div>
+  <figure class="poster">
+    <a href="assets/atoms-poster.pdf" target="_blank" rel="noopener" aria-label="Open full-size Battery aging poster in a new tab">
+      <img src="assets/atoms-poster.jpg" alt="ATOMS Lab poster on electrolyte composition and lithium-ion battery aging" width="1600" height="1200">
+    </a>
+    <figcaption>Summer research · 2025 <a class="resource-link" href="assets/atoms-poster.pdf" target="_blank" rel="noopener" aria-label="Open Battery aging poster in a new tab">View poster (PDF) ↗</a></figcaption>
+  </figure>
+  <div class="story"><h2 class="label">Project notes</h2>
+    <p>I wanted to understand how solvents, salts, and additives influence battery aging. I compared random forests, XGBoost, and neural networks, then used SHAP to see which ingredients influenced their predictions.</p><p>Some formulations appeared more than once in data extracted from the literature. I rebuilt the train and test sets to keep repeated formulations together. That gave us a clearer picture of how the models performed on unfamiliar mixtures.</p>
+
+    <div class="tags"><span>Python</span><span>XGBoost</span><span>scikit-learn</span></div>
+    <div class="actions"><a class="button primary" href="https://www.linkedin.com/posts/kevin-dai-b72952281_machinelearning-batteryresearch-energystorage-activity-7372746689595518976-4kDF">Research notes ↗</a><a class="button " href="https://atoms.mie.utoronto.ca/">ATOMS Lab ↗</a></div>
+  </div>
+  <div class="gallery" role="region" aria-label="Project media"><figure ><a class="full-image" href="assets/cell.svg" target="_blank" rel="noopener" aria-label="Open full size in a new tab — Conceptual diagram of ion transport inside a battery"><img src="assets/cell.svg" alt="Conceptual diagram of ion transport inside a battery" ></a><figcaption>Conceptual diagram of ion transport inside a battery</figcaption></figure>
+
+
+  </div>
+  <div class="next"><a href="projects.html">← All projects</a><a href="biochar.html">Biochar electrodes →</a></div>
+  </main>
+  <footer><div class="wrap bottom">
+    <span>© 2026 Kevin Dai</span>
+    <div><a href="contact.html">Contact</a><a href="https://www.linkedin.com/in/kevin-dai-b72952281/">LinkedIn</a><a href="https://github.com/yukevindai">GitHub</a><a href="https://devpost.com/codedai517">Devpost</a><a href="https://www.instagram.com/kevinroams.exe/">Instagram</a></div>
+  </div></footer>
+</body>
+</html>
